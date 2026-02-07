@@ -1,0 +1,22 @@
+{
+  "sms_count": {
+    "mean": 1889.47,
+    "std": 1174.11,
+    "source": "StudentLife SMS dataset"
+  },
+  "screen_time_minutes": {
+    "mean": 90.73,
+    "std": 16.01,
+    "source": "Derived from running_app timestamps (daily normalized)"
+  },
+  "steps": {
+    "mean": 6000,
+    "std": 1500,
+    "source": "placeholder (to be derived from sensing dataset)"
+  },
+  "sleep_hours": {
+    "mean": 7.0,
+    "std": 1.2,
+    "source": "placeholder (to be derived from inactivity windows)"
+  }
+}
