@@ -1,22 +1,18 @@
 {
-  "sms_count": {
-    "mean": 1889.47,
-    "std": 1174.11,
-    "source": "StudentLife SMS dataset"
+  "typing_speed": {
+    "mean": 35,
+    "std": 8
   },
-  "screen_time_minutes": {
+  "screen_time": {
     "mean": 90.73,
-    "std": 16.01,
-    "source": "Derived from running_app timestamps (daily normalized)"
+    "std": 16.01
   },
   "steps": {
     "mean": 6000,
-    "std": 1500,
-    "source": "placeholder (to be derived from sensing dataset)"
+    "std": 1500
   },
   "sleep_hours": {
     "mean": 7.0,
-    "std": 1.2,
-    "source": "placeholder (to be derived from inactivity windows)"
+    "std": 1.2
   }
 }
